@@ -1,0 +1,20 @@
+Package: minitails
+Title: Data Processing and Visualisation of Non-Adenosine Predictions in Poly(A) Tails
+Version: 0.0.1
+Authors@R: 
+    person(given = "Natalia",
+           family = "Gumińska",
+           role = c("aut", "cre"),
+           email = "nguminska@iimcb.gov.pl",
+           comment = c(ORCID = "0000-0002-4599-2897"))
+Maintainer: <nguminska@iimcb.gov.pl>
+Description: Provides tools for data manipulation and visualisation of
+    non-adenosine predictions in poly(A) tails from Oxford Nanopore
+    sequencing data. A lightweight version of ninetails without
+    the machine learning component.
+License: GPL (>= 3)
+URL: https://github.com/LRB-IIMCB/minitails
+Config/roxygen2/version: 8.0.0
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
