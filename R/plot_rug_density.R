@@ -9,11 +9,11 @@
 #' @param residue_data A dataframe or tibble containig non-A residue predictions
 #' made by ninetails pipeline.
 #'
-#' @param base character. One of the following ["C"/"G","U"]. This parameter
+#' @param base character. One of the following "C"/"G","U". This parameter
 #' defines which nonadenosine is to be plotted. It is obligatory to prevent
 #' the overplotting.
 #'
-#' @param max_length numeric [1]. This parameter controls maximum length
+#' @param max_length numeric (1). This parameter controls maximum length
 #' of the poly(A) tail to be taken into consideration for plotting.
 #'
 #' @return a ggplot2 object

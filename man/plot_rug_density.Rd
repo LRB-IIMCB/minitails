@@ -10,11 +10,11 @@ plot_rug_density(residue_data, base, max_length)
 \item{residue_data}{A dataframe or tibble containig non-A residue predictions
 made by ninetails pipeline.}
 
-\item{base}{character. One of the following \link{"C"/"G","U"}. This parameter
+\item{base}{character. One of the following "C"/"G","U". This parameter
 defines which nonadenosine is to be plotted. It is obligatory to prevent
 the overplotting.}
 
-\item{max_length}{numeric \link{1}. This parameter controls maximum length
+\item{max_length}{numeric (1). This parameter controls maximum length
 of the poly(A) tail to be taken into consideration for plotting.}
 }
 \value{
