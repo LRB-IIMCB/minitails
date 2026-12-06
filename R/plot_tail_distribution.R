@@ -6,7 +6,7 @@
 #' variable (e.g. samples, conditions etc.). The grouping variable must be a
 #' column within the input dataset passed to the function.
 #'
-#' User can specify this in samples_table if the ninetails pipeline output is
+#' User can specify this in samples_table if the ninetails/vulNon-A pipeline output is
 #' intended to be loaded into R session by \code{\link{read_residue_multiple}}
 #' and \code{\link{read_class_multiple}} functions or added manually by
 #' other means.
@@ -36,11 +36,11 @@
 #' The original code is available here:
 #' https://github.com/smaegol/nanotail/blob/master/R/polya_plots.R
 #'
-#' The function was simplified & adjusted to ninetails' naming convention
+#' The function was simplified & adjusted to ninetails'/vulNon-A naming convention
 #' to avoid confusion & overwriting, if both packages are loaded in the same
 #' R session.
 #'
-#' @param input_data the ninetails pipeline output data preprocessed with the
+#' @param input_data the ninetails/vulNon-A pipeline output data preprocessed with the
 #' \code{\link{merge_nonA_tables}} function or residue_data or other suitable data
 #'
 #' @param variable_to_plot [character] string, the variable to be plotted defined
@@ -70,7 +70,7 @@
 #' @examples
 #'\dontrun{
 #'
-#' plt <- ninetails::plot_tail_distribution(input_data = merged_nonA_tables,
+#' plt <- minitails::plot_tail_distribution(input_data = merged_nonA_tables,
 #'                                          variable_to_plot = "polya_length",
 #'                                          grouping_factor = "group",
 #'                                          max_length = 200,
@@ -91,7 +91,7 @@ plot_tail_distribution <- function(input_data,
   # Assertions
   if (missing(input_data)) {
     stop(
-      "Ninetails data are missing. Please provide a valid input_data argument",
+      "minitails data are missing. Please provide a valid input_data argument",
       call. = FALSE
     )
   }

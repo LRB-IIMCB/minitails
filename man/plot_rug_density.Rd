@@ -8,7 +8,7 @@ plot_rug_density(residue_data, base, max_length)
 }
 \arguments{
 \item{residue_data}{A dataframe or tibble containig non-A residue predictions
-made by ninetails pipeline.}
+made by ninetails/vulNon-A pipeline.}
 
 \item{base}{character. One of the following "C"/"G","U". This parameter
 defines which nonadenosine is to be plotted. It is obligatory to prevent
@@ -29,7 +29,7 @@ show the distributions of given residue.
 }
 \examples{
 \dontrun{
-ninetails::plot_rug_density(residue_data=residue_data, base="C", max_length=100)
+minitails::plot_rug_density(residue_data=residue_data, base="C", max_length=100)
 }
 
 }

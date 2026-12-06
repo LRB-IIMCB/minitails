@@ -16,7 +16,7 @@ plot_tail_distribution(
 )
 }
 \arguments{
-\item{input_data}{the ninetails pipeline output data preprocessed with the
+\item{input_data}{the ninetails/vulNon-A pipeline output data preprocessed with the
 \code{\link{merge_nonA_tables}} function or residue_data or other suitable data}
 
 \item{variable_to_plot}{\link{character} string, the variable to be plotted defined
@@ -49,7 +49,7 @@ variable (e.g. samples, conditions etc.). The grouping variable must be a
 column within the input dataset passed to the function.
 }
 \details{
-User can specify this in samples_table if the ninetails pipeline output is
+User can specify this in samples_table if the ninetails/vulNon-A pipeline output is
 intended to be loaded into R session by \code{\link{read_residue_multiple}}
 and \code{\link{read_class_multiple}} functions or added manually by
 other means.
@@ -78,14 +78,14 @@ author's permission.
 The original code is available here:
 https://github.com/smaegol/nanotail/blob/master/R/polya_plots.R
 
-The function was simplified & adjusted to ninetails' naming convention
+The function was simplified & adjusted to ninetails'/vulNon-A naming convention
 to avoid confusion & overwriting, if both packages are loaded in the same
 R session.
 }
 \examples{
 \dontrun{
 
-plt <- ninetails::plot_tail_distribution(input_data = merged_nonA_tables,
+plt <- minitails::plot_tail_distribution(input_data = merged_nonA_tables,
                                          variable_to_plot = "polya_length",
                                          grouping_factor = "group",
                                          max_length = 200,

@@ -2,7 +2,7 @@
 % Please edit documentation in R/plot_residue_counts.R
 \name{plot_residue_counts}
 \alias{plot_residue_counts}
-\title{Plot counts of nonadenosine residues found in ninetails output data}
+\title{Plot counts of nonadenosine residues found in ninetails/vulNon-A output data}
 \usage{
 plot_residue_counts(
   residue_data,
@@ -13,7 +13,7 @@ plot_residue_counts(
 }
 \arguments{
 \item{residue_data}{A dataframe or tibble containig non-A residue predictions
-made by ninetails pipeline}
+made by ninetails/vulNon-A pipeline}
 
 \item{grouping_factor}{grouping variable (e.g. "sample_name")}
 
@@ -52,7 +52,7 @@ to be reported.
 }
 \examples{
 \dontrun{
-ninetails::plot_residue_counts(residue_data=nonadenosine_residues_dataframe,
+minitails::plot_residue_counts(residue_data=nonadenosine_residues_dataframe,
                                grouping_factor="sample_name",
                                frequency=TRUE)
 }

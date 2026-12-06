@@ -19,7 +19,7 @@ Provides insight into the proportion of each quality tag category per sample
 or experiment condition defined by the user.
 }
 \details{
-This is the ninetails' implementation of the
+This is the minitails' implementation of the
 \code{\link[nanotail:plot_nanopolish_qc]{name}} function originally written
 by P. Krawczyk (smeagol) and incorporated within the NanoTail package.
 
@@ -27,7 +27,7 @@ For original source code, see:
 https://github.com/LRB-IIMCB/nanotail/blob/master/R/polya_plots.R
 
 The variable names were adjusted according to the naming convention within
-ninetails to avoid confusion.
+ninetails/vulNon-A to avoid confusion.
 
 Many thanks to the author of original source code for help and advice.
 }

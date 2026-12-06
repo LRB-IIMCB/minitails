@@ -13,7 +13,7 @@ plot_class_counts(
 }
 \arguments{
 \item{class_data}{A dataframe or tibble containing read_classes predictions
-made by ninetails pipeline}
+made by ninetails/vulNon-A pipeline}
 
 \item{grouping_factor}{character string. A grouping variable (e.g. "sample_name")}
 
@@ -34,7 +34,8 @@ ggplot object with read class prediction
 }
 \description{
 This function requires as input the dataframe with read_classes provided by
-ninetails pipeline. Function works in 3 flavours, by plotting either: \itemize{
+ninetails/vulNon-A pipeline. Function works in 3 flavours, by plotting either:
+\itemize{
 \item detailed classification (based on column "comments")
 \item crude classification (based on column "class")
 \item reads decorated with non-As exclusively
@@ -47,7 +48,7 @@ Many thanks to smeagol (Pawel Krawczyk) for advice & support!
 \examples{
 \dontrun{
 
-ninetails::plot_class_counts(class_data=read_classes_dataframe,
+minitails::plot_class_counts(class_data=read_classes_dataframe,
                              grouping_factor="sample_name",
                              frequency=TRUE,
                              type="R")

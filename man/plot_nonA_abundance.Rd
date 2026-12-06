@@ -8,7 +8,7 @@ plot_nonA_abundance(residue_data, grouping_factor = NA)
 }
 \arguments{
 \item{residue_data}{A dataframe or tibble containig non-A residue predictions
-made by ninetails pipeline}
+made by ninetails/vulNon-A pipeline}
 
 \item{grouping_factor}{character string. A grouping variable (e.g. "sample_name")}
 }
@@ -17,13 +17,13 @@ ggplot2 object
 }
 \description{
 This function plots frequencies of reads containing one, two or more separate
-instances (occurrences) of non-As reported by ninetails. The frequency
+instances (occurrences) of non-As reported by ninetails/vulNon-A. The frequency
 is computed with respect to the total amount of decorated reads in the
 analyzed dataset.
 }
 \examples{
 \dontrun{
-plt <- ninetails::plot_nonA_abundance(residue_data = residue_data,
+plt <- minitails::plot_nonA_abundance(residue_data = residue_data,
                                       grouping_factor = "sample_name")
 plt
 }

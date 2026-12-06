@@ -1,4 +1,4 @@
-#' Plot counts of nonadenosine residues found in ninetails output data
+#' Plot counts of nonadenosine residues found in ninetails/vulNon-A output data
 #'
 #' This function may report the non-A occurrences in two flavours: by read
 #' or by residue. To illustrate this, let's have a look at the following example:
@@ -21,7 +21,7 @@
 #' to be reported.
 #'
 #' @param residue_data A dataframe or tibble containig non-A residue predictions
-#' made by ninetails pipeline
+#' made by ninetails/vulNon-A pipeline
 #'
 #' @param grouping_factor grouping variable (e.g. "sample_name")
 #'
@@ -38,7 +38,7 @@
 #'
 #' @examples
 #'\dontrun{
-#' ninetails::plot_residue_counts(residue_data=nonadenosine_residues_dataframe,
+#' minitails::plot_residue_counts(residue_data=nonadenosine_residues_dataframe,
 #'                                grouping_factor="sample_name",
 #'                                frequency=TRUE)
 #' }
@@ -66,13 +66,13 @@ plot_residue_counts <- function(residue_data,
     residue_data2 <- residue_data[
       !duplicated(residue_data[c("readname", "prediction")]),
     ]
-    residue_counts <- ninetails::count_residues(
+    residue_counts <- minitails::count_residues(
       residue_data = residue_data2,
       grouping_factor = grouping_factor
     )
     title_suffix <- "reported by read"
   } else {
-    residue_counts <- ninetails::count_residues(
+    residue_counts <- minitails::count_residues(
       residue_data = residue_data,
       grouping_factor = grouping_factor
     )

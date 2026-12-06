@@ -1,17 +1,18 @@
 #' Plotting read classes data per category assigned to the analyzed reads.
 #'
 #' This function requires as input the dataframe with read_classes provided by
-#' ninetails pipeline. Function works in 3 flavours, by plotting either: \itemize{
-#' \item detailed classification (based on column "comments")
-#' \item crude classification (based on column "class")
-#' \item reads decorated with non-As exclusively
+#' ninetails/vulNon-A pipeline. Function works in 3 flavours, by plotting either:
+#' \itemize{
+#'  \item detailed classification (based on column "comments")
+#'  \item crude classification (based on column "class")
+#'  \item reads decorated with non-As exclusively
 #' }
 #'
 #' Function  based on the Nanotail equivalent: https://github.com/LRB-IIMCB/nanotail
 #' Many thanks to smeagol (Pawel Krawczyk) for advice & support!
 #'
 #' @param class_data A dataframe or tibble containing read_classes predictions
-#' made by ninetails pipeline
+#' made by ninetails/vulNon-A pipeline
 #'
 #' @param grouping_factor character string. A grouping variable (e.g. "sample_name")
 #'
@@ -33,7 +34,7 @@
 #' @examples
 #'\dontrun{
 #'
-#' ninetails::plot_class_counts(class_data=read_classes_dataframe,
+#' minitails::plot_class_counts(class_data=read_classes_dataframe,
 #'                              grouping_factor="sample_name",
 #'                              frequency=TRUE,
 #'                              type="R")
@@ -70,7 +71,7 @@ plot_class_counts <- function(class_data,
   )
 
   if (type == "R") {
-    class_counts <- ninetails::count_class(
+    class_counts <- minitails::count_class(
       class_data = class_data,
       grouping_factor = grouping_factor,
       detailed = TRUE
@@ -189,7 +190,7 @@ plot_class_counts <- function(class_data,
       )
 
   } else if (type == "N") {
-    class_counts <- ninetails::count_class(
+    class_counts <- minitails::count_class(
       class_data = class_data,
       grouping_factor = grouping_factor,
       detailed = FALSE
@@ -275,7 +276,7 @@ plot_class_counts <- function(class_data,
       ggplot2::scale_fill_manual(values = active_palette)
 
   } else if (type == "A") {
-    class_counts <- ninetails::count_class(
+    class_counts <- minitails::count_class(
       class_data = class_data,
       grouping_factor = grouping_factor,
       detailed = FALSE

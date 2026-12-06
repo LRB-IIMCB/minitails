@@ -1,12 +1,12 @@
 #' Plot abundances of reads with given amount of non-A residues per read
 #'
 #' This function plots frequencies of reads containing one, two or more separate
-#' instances (occurrences) of non-As reported by ninetails. The frequency
+#' instances (occurrences) of non-As reported by ninetails/vulNon-A. The frequency
 #' is computed with respect to the total amount of decorated reads in the
 #' analyzed dataset.
 #'
 #' @param residue_data A dataframe or tibble containig non-A residue predictions
-#' made by ninetails pipeline
+#' made by ninetails/vulNon-A pipeline
 #'
 #' @param grouping_factor character string. A grouping variable (e.g. "sample_name")
 #'
@@ -15,7 +15,7 @@
 #'
 #' @examples
 #' \dontrun{
-#' plt <- ninetails::plot_nonA_abundance(residue_data = residue_data,
+#' plt <- minitails::plot_nonA_abundance(residue_data = residue_data,
 #'                                       grouping_factor = "sample_name")
 #' plt
 #' }
@@ -43,7 +43,7 @@ plot_nonA_abundance <- function(residue_data, grouping_factor = NA) {
     residue_data$sample <- "all reads"
     grouping_factor <- "sample"
   }
-  nonA_counts <- ninetails::count_nonA_abundance(
+  nonA_counts <- minitails::count_nonA_abundance(
     residue_data = residue_data,
     grouping_factor = grouping_factor
   )
