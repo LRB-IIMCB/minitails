@@ -19,24 +19,24 @@ plot_tail_distribution(
 \item{input_data}{the ninetails/vulNon-A pipeline output data preprocessed with the
 \code{\link{merge_nonA_tables}} function or residue_data or other suitable data}
 
-\item{variable_to_plot}{\link{character} string, the variable to be plotted defined
+\item{variable_to_plot}{[character] string, the variable to be plotted defined
 by the user. By default (if not provided by the user) the polya_length would
 be plotted. Note that this variable has to be the column of input_data.}
 
-\item{grouping_factor}{\link{character} string, the grouping variable defined
+\item{grouping_factor}{[character] string, the grouping variable defined
 by the user. Note that this variable has to be the column of input_data.}
 
-\item{max_length}{\link{numeric} maximum length of plotted tail data}
+\item{max_length}{[numeric] maximum length of plotted tail data}
 
-\item{value_to_show}{\link{character} string; one of the measures of central
+\item{value_to_show}{[character] string; one of the measures of central
 tendency: either the "mode", the "median" or the "mean" value, which user
 wants to be displayed on the plot. By default, none is specified.}
 
-\item{ndensity}{logical \link{TRUE/FALSE}. If TRUE, the normalized density would
+\item{ndensity}{logical [TRUE/FALSE]. If TRUE, the normalized density would
 be shown. If false - the data would not be normalized. It is set to "TRUE"
 by default.}
 
-\item{title}{logical \link{TRUE/FALSE}. If TRUE, the title + subtitles would be
+\item{title}{logical [TRUE/FALSE]. If TRUE, the title + subtitles would be
 displayed. If not - the title & subtitle would not be visible.}
 }
 \value{
@@ -66,6 +66,7 @@ Mean and median are computed using base R functions.
 The mode value (if specified by value_to_show argument) is computed using
 the \code{\link{get_mode}} function. This is a custom helper function written
 based on this thread: https://stackoverflow.com/questions/2547402/how-to-find-the-statistical-mode
+
 
 This returns the density mode for
 normalized data to avoid unexpected results (messed-up plots) which may occur

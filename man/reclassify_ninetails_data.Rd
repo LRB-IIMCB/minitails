@@ -28,29 +28,29 @@ containing transcript identifiers (e.g. \code{"contig"},
 \code{"ensembl_transcript_id_short"}).}
 
 \item{ref}{Character string, character vector, or \code{NULL}
-(default). Whitelist of transcripts with hybrid tails. Built-in
-options:
+  (default). Whitelist of transcripts with hybrid tails. Built-in
+  options:
 \describe{
-\item{\code{"athaliana"}}{\emph{Arabidopsis thaliana}}
-\item{\code{"hsapiens"}}{\emph{Homo sapiens}}
-\item{\code{"mmusculus"}}{\emph{Mus musculus}}
-\item{\code{"scerevisiae"}}{\emph{Saccharomyces cerevisiae}}
-\item{\code{"celegans"}}{\emph{Caenorhabditis elegans}}
-\item{\code{"tbrucei"}}{\emph{Trypanosoma brucei}}
+  \item{\code{"athaliana"}}{\emph{Arabidopsis thaliana}}
+  \item{\code{"hsapiens"}}{\emph{Homo sapiens}}
+  \item{\code{"mmusculus"}}{\emph{Mus musculus}}
+  \item{\code{"scerevisiae"}}{\emph{Saccharomyces cerevisiae}}
+  \item{\code{"celegans"}}{\emph{Caenorhabditis elegans}}
+  \item{\code{"tbrucei"}}{\emph{Trypanosoma brucei}}
 }
-A custom character vector may also be provided. Must be consistent
-with the content of \code{transcript_column}. Using a whitelist is
-optional but allows retrieval of more true positive data.}
+  A custom character vector may also be provided. Must be consistent
+  with the content of \code{transcript_column}. Using a whitelist is
+  optional but allows retrieval of more true positive data.}
 }
 \value{
 A named list with two data frames:
 \describe{
-\item{class_data}{Data frame. Corrected read classifications with
-\code{class} and \code{comments} columns updated. Compatible with
-plotting functions.}
-\item{residue_data}{Data frame. Filtered non-A residue predictions
-with ambiguous positions removed. Intermediate QC columns are
-dropped.}
+  \item{class_data}{Data frame. Corrected read classifications with
+    \code{class} and \code{comments} columns updated. Compatible with
+    plotting functions.}
+  \item{residue_data}{Data frame. Filtered non-A residue predictions
+    with ambiguous positions removed. Intermediate QC columns are
+    dropped.}
 }
 }
 \description{
@@ -70,14 +70,14 @@ reads accordingly.
 
 The procedure:
 \enumerate{
-\item \code{\link{correct_residue_data}} annotates each non-A
-position with a quality flag (\code{qc_pos}).
-\item \code{\link{correct_class_data}} reclassifies reads whose
-\emph{all} non-A positions are flagged as ambiguous.
-\item Ambiguous positions (\code{qc_pos == "N"}) are dropped from
-the residue table.
-\item Corrected columns (\code{corr_class}, \code{corr_comments})
-are renamed to \code{class} and \code{comments}.
+  \item \code{\link{correct_residue_data}} annotates each non-A
+    position with a quality flag (\code{qc_pos}).
+  \item \code{\link{correct_class_data}} reclassifies reads whose
+    \emph{all} non-A positions are flagged as ambiguous.
+  \item Ambiguous positions (\code{qc_pos == "N"}) are dropped from
+    the residue table.
+  \item Corrected columns (\code{corr_class}, \code{corr_comments})
+    are renamed to \code{class} and \code{comments}.
 }
 }
 \section{Caution}{
@@ -100,7 +100,7 @@ rec_results <- ninetails::reclassify_ninetails_data(
 }
 \seealso{
 \code{\link{correct_residue_data}} and
-\code{\link{correct_class_data}} for the underlying steps,
-\code{\link{check_tails_guppy}} and \code{\link{create_outputs}} for
-the pipeline that produces the input data.
+  \code{\link{correct_class_data}} for the underlying steps,
+  \code{\link{check_tails_guppy}} and \code{\link{create_outputs}} for
+  the pipeline that produces the input data.
 }

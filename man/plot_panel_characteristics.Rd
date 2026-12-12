@@ -47,11 +47,11 @@ or set of transcripts, respectively).
 \details{
 The function assembles panels A-E into a patchwork layout:
 \itemize{
-\item \strong{A} - Read categories (blank, non-A containing, total)
-\item \strong{B} - Counts of reads containing C, G, or U residues
-\item \strong{C} - Distribution of poly(A) tail lengths
-\item \strong{D} - Normalized distribution of non-A positions
-\item \strong{E} - Raw distribution of non-A positions
+  \item \strong{A} - Read categories (blank, non-A containing, total)
+  \item \strong{B} - Counts of reads containing C, G, or U residues
+  \item \strong{C} - Distribution of poly(A) tail lengths
+  \item \strong{D} - Normalized distribution of non-A positions
+  \item \strong{E} - Raw distribution of non-A positions
 }
 }
 \section{Internal column filtering}{
@@ -70,19 +70,19 @@ Therefore, all columns listed below must be present in the supplied inputs.
 Must contain at least the following columns:
 
 \describe{
-\item{readname}{Character. Unique read identifier.}
-\item{prediction}{Character or factor. Predicted non-A residue
-(e.g., "C", "G", "U").}
-\item{est_nonA_pos}{Numeric. Estimated position of the non-A residue
-within the poly(A) tail.}
-\item{polya_length}{Numeric. Estimated poly(A) tail length.}
+  \item{readname}{Character. Unique read identifier.}
+  \item{prediction}{Character or factor. Predicted non-A residue
+  (e.g., "C", "G", "U").}
+  \item{est_nonA_pos}{Numeric. Estimated position of the non-A residue
+  within the poly(A) tail.}
+  \item{polya_length}{Numeric. Estimated poly(A) tail length.}
 }
 
 These columns are used for:
 \itemize{
-\item binning positions and tail lengths (Panels D and E),
-\item computing normalized residue frequencies,
-\item generating residue-level counts and labels.
+  \item binning positions and tail lengths (Panels D and E),
+  \item computing normalized residue frequencies,
+  \item generating residue-level counts and labels.
 }
 
 }
@@ -92,8 +92,8 @@ These columns are used for:
 Must contain at least:
 
 \describe{
-\item{readname}{Character. Required for merging with residue data.}
-\item{group}{Character or factor. Experimental group identifier.}
+  \item{readname}{Character. Required for merging with residue data.}
+  \item{group}{Character or factor. Experimental group identifier.}
 }
 
 This input is internally merged with \code{input_residue_data} using
@@ -107,30 +107,30 @@ Must be the output of \code{\link{merge_nonA_tables}} and contain at least
 the following columns (used for tail distribution, summarization and plotting):
 
 \describe{
-\item{sample}{Character. Sample identifier.}
-\item{group}{Character or factor. Experimental group identifier.}
-\item{readname}{Character. Unique read identifier.}
-\item{prediction}{Character or factor. Non-A residue prediction.}
-\item{est_nonA_pos}{Numeric. Estimated non-A position.}
-\item{polya_length}{Numeric. Poly(A) tail length.}
-\item{class}{Character. Read classification label.}
-\item{comments}{Character. Additional classification comments.}
-\item{transcript}{Character. Transcript name.}
-\item{ensembl_transcript_id_full}{Character. Full Ensembl transcript ID.}
-\item{ensembl_transcript_id_short}{Character. Short Ensembl transcript ID.}
-\item{prediction_C}{Numeric or logical. Indicator/count of C residues.}
-\item{prediction_G}{Numeric or logical. Indicator/count of G residues.}
-\item{prediction_U}{Numeric or logical. Indicator/count of U residues.}
-\item{nonA_residues}{Character. Encoded non-A residue information;
-\code{NA} indicates blank tail.}
+  \item{sample}{Character. Sample identifier.}
+  \item{group}{Character or factor. Experimental group identifier.}
+  \item{readname}{Character. Unique read identifier.}
+  \item{prediction}{Character or factor. Non-A residue prediction.}
+  \item{est_nonA_pos}{Numeric. Estimated non-A position.}
+  \item{polya_length}{Numeric. Poly(A) tail length.}
+  \item{class}{Character. Read classification label.}
+  \item{comments}{Character. Additional classification comments.}
+  \item{transcript}{Character. Transcript name.}
+  \item{ensembl_transcript_id_full}{Character. Full Ensembl transcript ID.}
+  \item{ensembl_transcript_id_short}{Character. Short Ensembl transcript ID.}
+  \item{prediction_C}{Numeric or logical. Indicator/count of C residues.}
+  \item{prediction_G}{Numeric or logical. Indicator/count of G residues.}
+  \item{prediction_U}{Numeric or logical. Indicator/count of U residues.}
+  \item{nonA_residues}{Character. Encoded non-A residue information;
+  \code{NA} indicates blank tail.}
 }
 
 These columns are required because they are internally retained for:
 \itemize{
-\item classification summaries (Panels A and B),
-\item tail length distributions (Panel C),
-\item grouping and normalization logic,
-\item detection of blank vs non-A containing reads.
+  \item classification summaries (Panels A and B),
+  \item tail length distributions (Panel C),
+  \item grouping and normalization logic,
+  \item detection of blank vs non-A containing reads.
 }
 
 }

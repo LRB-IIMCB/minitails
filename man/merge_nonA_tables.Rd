@@ -27,9 +27,9 @@ instead.}
 }
 \value{
 A tibble with summarised information from both ninetails
-outputs: all columns from \code{class_data} plus
-\code{prediction_C}, \code{prediction_G}, \code{prediction_U}, and
-\code{nonA_residues}.
+  outputs: all columns from \code{class_data} plus
+  \code{prediction_C}, \code{prediction_G}, \code{prediction_U}, and
+  \code{nonA_residues}.
 }
 \description{
 Combines the \code{read_classes} and \code{nonadenosine_residues} data
@@ -85,10 +85,10 @@ merged_tables <- ninetails::merge_nonA_tables(
 }
 \seealso{
 \code{\link{spread_nonA_residues}} for the reshaping step,
-\code{\link{summarize_nonA}} for transcript-level summaries from the
-merged table,
-\code{\link{calculate_fisher}} for statistical testing on the merged
-table,
-\code{\link{read_class_single}} and \code{\link{read_residue_single}}
-for loading the input data.
+  \code{\link{summarize_nonA}} for transcript-level summaries from the
+  merged table,
+  \code{\link{calculate_fisher}} for statistical testing on the merged
+  table,
+  \code{\link{read_class_single}} and \code{\link{read_residue_single}}
+  for loading the input data.
 }

@@ -17,12 +17,12 @@ predictions from the ninetails pipeline.}
 }
 \value{
 A tibble identical to \code{class_data} with two additional
-columns:
+  columns:
 \describe{
-\item{corr_class}{Character. Corrected classification: original
-\code{class} value, or \code{"blank"} for artefact-only reads.}
-\item{corr_comments}{Character. Corrected comment: original
-\code{comments} value, or \code{"MPU"} for reclassified reads.}
+  \item{corr_class}{Character. Corrected classification: original
+    \code{class} value, or \code{"blank"} for artefact-only reads.}
+  \item{corr_comments}{Character. Corrected comment: original
+    \code{comments} value, or \code{"MPU"} for reclassified reads.}
 }
 }
 \description{
@@ -63,7 +63,7 @@ class_data_corrected <- ninetails::correct_class_data(
 }
 \seealso{
 \code{\link{correct_residue_data}} for the preceding step,
-\code{\link{reclassify_ninetails_data}} for the high-level wrapper,
-\code{\link{create_outputs}} for the pipeline that produces the
-input data.
+  \code{\link{reclassify_ninetails_data}} for the high-level wrapper,
+  \code{\link{create_outputs}} for the pipeline that produces the
+  input data.
 }

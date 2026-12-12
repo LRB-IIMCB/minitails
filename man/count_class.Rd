@@ -22,8 +22,8 @@ provided based on the \code{comments} column (fine-grained). If
 }
 \value{
 A tibble with columns for the grouping variable (if provided),
-the classification label (\code{comments} or \code{class}), and
-\code{n} (the count).
+  the classification label (\code{comments} or \code{class}), and
+  \code{n} (the count).
 }
 \description{
 Tabulates the prediction information contained in the \code{read_classes}
@@ -49,8 +49,8 @@ class_counted <- minitails::count_class(
 }
 \seealso{
 \code{\link{read_class_single}} and
-\code{\link{read_class_multiple}} for loading class data,
-\code{\link{count_residues}} for the analogous residue-level counts,
-\code{\link{merge_nonA_tables}} for combining class and residue
-data.
+  \code{\link{read_class_multiple}} for loading class data,
+  \code{\link{count_residues}} for the analogous residue-level counts,
+  \code{\link{merge_nonA_tables}} for combining class and residue
+  data.
 }

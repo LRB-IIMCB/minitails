@@ -17,7 +17,7 @@ column in \code{residue_data} to use as a grouping variable
 }
 \value{
 A tibble with columns for the grouping variable (if provided),
-\code{prediction} (nucleotide type), and \code{n} (the count).
+  \code{prediction} (nucleotide type), and \code{n} (the count).
 }
 \description{
 Tabulates the \code{prediction} column of the
@@ -38,7 +38,7 @@ residue_counted <- ninetails::count_residues(
 }
 \seealso{
 \code{\link{count_class}} for counting read-level classes,
-\code{\link{read_residue_single}} and
-\code{\link{read_residue_multiple}} for loading residue data,
-\code{\link{summarize_nonA}} for transcript-level summaries.
+  \code{\link{read_residue_single}} and
+  \code{\link{read_residue_multiple}} for loading residue data,
+  \code{\link{summarize_nonA}} for transcript-level summaries.
 }

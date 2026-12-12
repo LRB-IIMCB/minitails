@@ -17,12 +17,12 @@ made by ninetails/vulNon-A pipeline}
 
 \item{grouping_factor}{grouping variable (e.g. "sample_name")}
 
-\item{by_read}{logical \link{TRUE/FALSE}. If TRUE, the count/frequency data
+\item{by_read}{logical [TRUE/FALSE]. If TRUE, the count/frequency data
 per reads with given residues will be plotted (i.e. how many reads contain
 given residue. If FALSE, the number of residues will be plotted).
 Set to FALSE by default.}
 
-\item{frequency}{logical \link{TRUE/FALSE}. If TRUE, the frequency will be plotted.
+\item{frequency}{logical [TRUE/FALSE]. If TRUE, the frequency will be plotted.
 If FALSE, raw counts will be shown. This parameter is set to TRUE by default.}
 }
 \value{

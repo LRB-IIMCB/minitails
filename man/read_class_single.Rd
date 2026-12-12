@@ -16,13 +16,13 @@ existing \code{sample_name} column with a warning.}
 }
 \value{
 A tibble containing read_classes predictions with the following
-additional columns (when GENCODE contigs are present):
+  additional columns (when GENCODE contigs are present):
 \describe{
-\item{transcript}{Character. Gene symbol parsed from GENCODE contig.}
-\item{ensembl_transcript_id_full}{Character. Ensembl transcript ID
-with version number.}
-\item{ensembl_transcript_id_short}{Character. Ensembl transcript ID
-without version number.}
+  \item{transcript}{Character. Gene symbol parsed from GENCODE contig.}
+  \item{ensembl_transcript_id_full}{Character. Ensembl transcript ID
+    with version number.}
+  \item{ensembl_transcript_id_short}{Character. Ensembl transcript ID
+    without version number.}
 }
 }
 \description{
@@ -57,7 +57,7 @@ class_data <- minitails::read_class_single(class_path)
 }
 \seealso{
 \code{\link{read_class_multiple}} for batch loading,
-\code{\link{correct_labels}} for the backward-compatibility step,
-\code{\link{check_tails_guppy}} for the pipeline that produces the
-input file.
+  \code{\link{correct_labels}} for the backward-compatibility step,
+  \code{\link{check_tails_guppy}} for the pipeline that produces the
+  input file.
 }

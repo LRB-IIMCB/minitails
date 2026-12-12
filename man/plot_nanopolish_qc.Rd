@@ -9,7 +9,7 @@ plot_nanopolish_qc(processing_info, frequency = TRUE)
 \arguments{
 \item{processing_info}{the output of nanopolish_qc function}
 
-\item{frequency}{logical \link{TRUE/FALSE}.}
+\item{frequency}{logical [TRUE/FALSE].}
 }
 \value{
 a ggplot object

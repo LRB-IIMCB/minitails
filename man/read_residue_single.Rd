@@ -16,13 +16,13 @@ existing \code{sample_name} column with a warning.}
 }
 \value{
 A tibble containing non-A residue predictions with the
-following additional columns (when GENCODE contigs are present):
+  following additional columns (when GENCODE contigs are present):
 \describe{
-\item{transcript}{Character. Gene symbol parsed from GENCODE contig.}
-\item{ensembl_transcript_id_full}{Character. Ensembl transcript ID
-with version number.}
-\item{ensembl_transcript_id_short}{Character. Ensembl transcript ID
-without version number.}
+  \item{transcript}{Character. Gene symbol parsed from GENCODE contig.}
+  \item{ensembl_transcript_id_full}{Character. Ensembl transcript ID
+    with version number.}
+  \item{ensembl_transcript_id_short}{Character. Ensembl transcript ID
+    without version number.}
 }
 }
 \description{
@@ -55,7 +55,7 @@ residue_data <- minitails::read_residue_single(residue_path)
 }
 \seealso{
 \code{\link{read_residue_multiple}} for batch loading,
-\code{\link{read_class_single}} for the analogous class data loader,
-\code{\link{check_tails_guppy}} for the pipeline that produces the
-input file.
+  \code{\link{read_class_single}} for the analogous class data loader,
+  \code{\link{check_tails_guppy}} for the pipeline that produces the
+  input file.
 }

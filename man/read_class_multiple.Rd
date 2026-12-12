@@ -8,14 +8,14 @@ read_class_multiple(samples_table, ...)
 }
 \arguments{
 \item{samples_table}{Data frame or tibble containing sample metadata and
-file paths. Must have at least two columns:
+  file paths. Must have at least two columns:
 \describe{
-\item{class_path}{Character. Path to the \code{read_classes}
-prediction file for each sample.}
-\item{sample_name}{Character/factor. Unique sample identifier.}
+  \item{class_path}{Character. Path to the \code{read_classes}
+    prediction file for each sample.}
+  \item{sample_name}{Character/factor. Unique sample identifier.}
 }
-Additional metadata columns (e.g. \code{group}, \code{condition})
-are preserved and propagated to the output.}
+  Additional metadata columns (e.g. \code{group}, \code{condition})
+  are preserved and propagated to the output.}
 
 \item{...}{Additional parameters passed to
 \code{\link{read_class_single}} (currently accepts
@@ -23,8 +23,8 @@ are preserved and propagated to the output.}
 }
 \value{
 A tibble containing read_classes data for all specified
-samples, with metadata from \code{samples_table} stored as
-additional columns.
+  samples, with metadata from \code{samples_table} stored as
+  additional columns.
 }
 \description{
 Batch-loads any number of \code{read_classes} prediction files with a
@@ -54,8 +54,8 @@ classes_data <- minitails::read_class_multiple(samples_table)
 }
 \seealso{
 \code{\link{read_class_single}} for the per-file loader,
-\code{\link{read_residue_multiple}} for the analogous residue data
-loader,
-\code{\link{merge_nonA_tables}} for combining class and residue
-outputs.
+  \code{\link{read_residue_multiple}} for the analogous residue data
+  loader,
+  \code{\link{merge_nonA_tables}} for combining class and residue
+  outputs.
 }

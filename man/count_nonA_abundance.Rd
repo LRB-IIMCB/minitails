@@ -15,8 +15,8 @@ column to use as a grouping variable (e.g. \code{"sample_name"}).}
 }
 \value{
 A tibble with columns for the grouping variable (if provided),
-\code{instances} (one of \code{"single"}, \code{"two"},
-\code{"more"}), and \code{count} (the number of reads in each bin).
+  \code{instances} (one of \code{"single"}, \code{"two"},
+  \code{"more"}), and \code{count} (the number of reads in each bin).
 }
 \description{
 Categorises reads into three abundance bins based on how many
@@ -36,6 +36,6 @@ nonA_abundance <- ninetails::count_nonA_abundance(
 }
 \seealso{
 \code{\link{count_residues}} for counting total residue hits,
-\code{\link{count_class}} for counting read-level classes,
-\code{\link{read_residue_single}} for loading residue data.
+  \code{\link{count_class}} for counting read-level classes,
+  \code{\link{read_residue_single}} for loading residue data.
 }

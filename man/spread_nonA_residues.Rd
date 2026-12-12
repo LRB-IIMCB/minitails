@@ -16,17 +16,17 @@ numeric (Dorado MAPQ).}
 }
 \value{
 A tibble in wide format with one row per read. In addition to
-the original columns (minus \code{est_nonA_pos} and
-\code{prediction}), the following are added:
+  the original columns (minus \code{est_nonA_pos} and
+  \code{prediction}), the following are added:
 \describe{
-\item{prediction_C}{Integer. Number of C residues detected in the
-read.}
-\item{prediction_G}{Integer. Number of G residues detected in the
-read.}
-\item{prediction_U}{Integer. Number of U residues detected in the
-read.}
-\item{nonA_residues}{Character. CIGAR-like string summarising all
-non-A positions (e.g. \code{"C12:G25:U40"}).}
+  \item{prediction_C}{Integer. Number of C residues detected in the
+    read.}
+  \item{prediction_G}{Integer. Number of G residues detected in the
+    read.}
+  \item{prediction_U}{Integer. Number of U residues detected in the
+    read.}
+  \item{nonA_residues}{Character. CIGAR-like string summarising all
+    non-A positions (e.g. \code{"C12:G25:U40"}).}
 }
 }
 \description{
@@ -55,6 +55,6 @@ spread_table <- ninetails::spread_nonA_residues(
 }
 \seealso{
 \code{\link{merge_nonA_tables}} which calls this function
-internally,
-\code{\link{read_residue_single}} for loading residue data.
+  internally,
+  \code{\link{read_residue_single}} for loading residue data.
 }

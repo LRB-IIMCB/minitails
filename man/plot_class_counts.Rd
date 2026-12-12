@@ -17,10 +17,10 @@ made by ninetails/vulNon-A pipeline}
 
 \item{grouping_factor}{character string. A grouping variable (e.g. "sample_name")}
 
-\item{frequency}{logical \link{TRUE/FALSE}. If TRUE, the frequency will be plotted.
+\item{frequency}{logical [TRUE/FALSE]. If TRUE, the frequency will be plotted.
 If FALSE, raw counts will be shown. This parameter is set to TRUE by default.}
 
-\item{type}{character string \link{"R"/"N"/"A"}. This variable controls the level
+\item{type}{character string ["R"/"N"/"A"]. This variable controls the level
 of detail of the resulting plot:
 \itemize{
 \item "R" - detailed classification (based on column "comments")
@@ -36,9 +36,9 @@ ggplot object with read class prediction
 This function requires as input the dataframe with read_classes provided by
 ninetails/vulNon-A pipeline. Function works in 3 flavours, by plotting either:
 \itemize{
-\item detailed classification (based on column "comments")
-\item crude classification (based on column "class")
-\item reads decorated with non-As exclusively
+ \item detailed classification (based on column "comments")
+ \item crude classification (based on column "class")
+ \item reads decorated with non-As exclusively
 }
 }
 \details{

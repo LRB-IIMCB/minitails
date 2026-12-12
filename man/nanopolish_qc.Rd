@@ -16,7 +16,7 @@ used for grouping (e.g. \code{"sample_name"}).}
 }
 \value{
 A tibble with columns for the grouping variable (if provided),
-\code{qc_tag}, and \code{n} (the count).
+  \code{qc_tag}, and \code{n} (the count).
 }
 \description{
 Returns read counts for each \code{qc_tag} category (e.g.
@@ -40,5 +40,5 @@ Variable names were adjusted to match the ninetails naming convention.
 
 \seealso{
 \code{\link{read_class_single}} for loading class data,
-\code{\link{count_class}} for counting read classification labels.
+  \code{\link{count_class}} for counting read classification labels.
 }

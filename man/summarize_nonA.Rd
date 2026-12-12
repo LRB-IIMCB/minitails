@@ -25,19 +25,19 @@ pre-processing; can be changed by the user).}
 \value{
 A tibble with one row per transcript per group, containing:
 \describe{
-\item{polya_median}{Numeric. Median poly(A) tail length for the
-transcript.}
-\item{polya_mean}{Numeric. Mean poly(A) tail length for the
-transcript.}
-\item{counts_total}{Integer. Total number of reads mapped to the
-transcript.}
-\item{counts_blank}{Integer. Number of reads with no non-A
-residues.}
-\item{counts_nonA / hits_nonA}{Integer. Reads with any non-A /
-total non-A hits.}
-\item{counts_C / hits_C}{Integer. Reads with C / total C hits.}
-\item{counts_G / hits_G}{Integer. Reads with G / total G hits.}
-\item{counts_U / hits_U}{Integer. Reads with U / total U hits.}
+  \item{polya_median}{Numeric. Median poly(A) tail length for the
+    transcript.}
+  \item{polya_mean}{Numeric. Mean poly(A) tail length for the
+    transcript.}
+  \item{counts_total}{Integer. Total number of reads mapped to the
+    transcript.}
+  \item{counts_blank}{Integer. Number of reads with no non-A
+    residues.}
+  \item{counts_nonA / hits_nonA}{Integer. Reads with any non-A /
+    total non-A hits.}
+  \item{counts_C / hits_C}{Integer. Reads with C / total C hits.}
+  \item{counts_G / hits_G}{Integer. Reads with G / total G hits.}
+  \item{counts_U / hits_U}{Integer. Reads with U / total U hits.}
 }
 }
 \description{
@@ -48,11 +48,11 @@ user-defined factors (e.g. sample, condition).
 \details{
 The distinction between \strong{counts} and \strong{hits}:
 \itemize{
-\item \strong{counts} - number of reads containing at least one
-occurrence of a given non-A residue type.
-\item \strong{hits} - total number of occurrences of a given non-A
-residue type across all reads (a single read may contribute
-multiple hits).
+  \item \strong{counts} - number of reads containing at least one
+    occurrence of a given non-A residue type.
+  \item \strong{hits} - total number of occurrences of a given non-A
+    residue type across all reads (a single read may contribute
+    multiple hits).
 }
 }
 \examples{
@@ -67,8 +67,8 @@ summarized <- ninetails::summarize_nonA(
 }
 \seealso{
 \code{\link{merge_nonA_tables}} for preparing the input,
-\code{\link{calculate_fisher}} for statistical testing on merged
-data,
-\code{\link{annotate_with_biomart}} for adding gene-level
-annotation.
+  \code{\link{calculate_fisher}} for statistical testing on merged
+  data,
+  \code{\link{annotate_with_biomart}} for adding gene-level
+  annotation.
 }
