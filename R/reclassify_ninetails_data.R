@@ -141,7 +141,7 @@ reclassify_ninetails_data <- function(residue_data,
   load(path_to_builtin_whitelists)
 
   # deal with ambiguous positions
-  residue_data_edited <- ninetails::correct_residue_data(
+  residue_data_edited <- minitails::correct_residue_data(
     class_data = class_data,
     residue_data = residue_data,
     grouping_factor = grouping_factor,
@@ -150,7 +150,7 @@ reclassify_ninetails_data <- function(residue_data,
   )
 
   # deal with classification
-  class_data <- ninetails::correct_class_data(
+  class_data <- minitails::correct_class_data(
     residue_data_edited = residue_data_edited,
     class_data = class_data
   ) %>%

@@ -234,7 +234,7 @@ plot_panel_characteristics <- function(input_residue_data,
   ##############################################################################
 
   if (!is.null(input_class_data)) {
-    input_merged_nonA_tables_data <- ninetails::merge_nonA_tables(
+    input_merged_nonA_tables_data <- minitails::merge_nonA_tables(
       residue_data = input_residue_data,
       class_data = input_class_data,
       pass_only = F
@@ -451,7 +451,7 @@ plot_panel_characteristics <- function(input_residue_data,
   } else {
     stop(
       "Unknown argument defined. Please provide correct parameter",
-      .call = FALSE
+      call. = FALSE
     )
   }
 
@@ -460,7 +460,7 @@ plot_panel_characteristics <- function(input_residue_data,
   input_residue_data$round_length <- NULL
 
   ## READ COUNTS FOR METRIC PLOT
-  summarized_nonA <- ninetails::summarize_nonA(
+  summarized_nonA <- minitails::summarize_nonA(
     input_merged_nonA_tables_data,
     summary_factors = c("group"),
     transcript_id_column = NULL
@@ -575,7 +575,7 @@ plot_panel_characteristics <- function(input_residue_data,
     ggplot2::coord_flip()
 
   # distribution plot:
-  distrib_plot <- ninetails::plot_tail_distribution(
+  distrib_plot <- minitails::plot_tail_distribution(
     input_data = tail_distribution_data,
     variable_to_plot = "polya_length",
     max_length = max_length,
@@ -709,7 +709,7 @@ plot_panel_characteristics <- function(input_residue_data,
   } else {
     stop(
       "Unknown type of data defined. Please provide correct parameter",
-      .call = FALSE
+      call. = FALSE
     )
   }
 

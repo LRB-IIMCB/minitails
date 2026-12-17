@@ -160,7 +160,7 @@ merge_nonA_tables <- function(class_data,
   }
 
   # Spread residue_data
-  spread_table <- ninetails::spread_nonA_residues(residue_data)
+  spread_table <- minitails::spread_nonA_residues(residue_data)
 
   # Merge the data (spreaded residue + classes)
   # Join on all common columns
