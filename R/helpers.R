@@ -89,3 +89,127 @@ assert_dir_exists <- function(x, arg_name = NULL) {
 no_na <- function(x) {
   !anyNA(x)
 }
+
+
+################################################################################
+# ADDITIONAL DATA PROCESSING HELPERS
+################################################################################
+#' Calculate the statistical mode of a numeric vector
+#'
+#' Computes the statistical mode (most frequent value) using one of two
+#' methods. The \code{"density"} method (default) returns the mode from
+#' the normalized kernel density estimate and always produces a single
+#' value. The \code{"value"} method returns the actual most frequent
+#' value(s) and may return multiple values for multimodal data.
+#'
+#' @section Acknowledgements:
+#' Written based on the following Stack Overflow thread:
+#' \url{https://stackoverflow.com/questions/2547402/how-to-find-the-statistical-mode}.
+#' Special thanks to Chris and hugovdberg.
+#'
+#' @param x Numeric vector. Values to compute the mode for.
+#'
+#' @param method Character string. Which method to use for computing the
+#'   statistical mode. Two options: \code{"density"} (default) for the
+#'   kernel density estimate mode, or \code{"value"} for the actual most
+#'   frequent value(s).
+#'
+#' @param na.rm Logical. Whether to remove \code{NA} values before
+#'   computation. Default: \code{FALSE}.
+#'
+#' @return Numeric. The statistical mode of the input vector. Returns a
+#'   single value when \code{method = "density"}, or one or more values
+#'   when \code{method = "value"} (for multimodal data).
+#'
+#' @keywords internal
+#'
+#' @examples
+#' \dontrun{
+#'
+#' test1 <- c(rep(2, 5), rep(3, 4), rep(1, 4), rep(8, 2))
+#' test2 <- c(rep(2, 5), rep(3, 4), rep(1, 4), rep(8, 5))
+#'
+#' result <- minitails:::get_mode(x = test1, method = "value")
+#' print(result)
+#'
+#' }
+#'
+get_mode <- function(x, method = "density", na.rm = FALSE) {
+  # assertions
+  assert_condition(
+    is.numeric(x),
+    "Provided vector must be numeric. Please provide a valid argument."
+  )
+
+  x <- unlist(x)
+  if (na.rm) {
+    x <- x[!is.na(x)]
+  }
+
+  if (method %in% c("value", "density", "") | is.na(method)) {
+    # Return actual mode (from the real values in dataset)
+    if (method %in% c("density", "")) {
+      # Return density mode for normalized data - only for numeric!)
+      d <- stats::density(x)
+      return(d$x[d$y == max(d$y)])
+      #return(modeest::mlv(x,na.rm=TRUE,method="parzen", abc=T)) #in some cases this method produces "weird" output
+    } else if (method %in% c("value")) {
+      uniqx <- unique(x)
+      n <- length(uniqx)
+      freqx <- tabulate(match(x, uniqx))
+      modex <- freqx == max(freqx)
+      return(uniqx[which(modex)])
+    }
+  } else {
+    stop(
+      "Wrong mode provided. Please provide either 'density' or 'value'",
+      call. = FALSE
+    )
+  }
+}
+
+#' Correct read class labels for backward compatibility
+#'
+#' Resolves naming convention changes between pre-release and current
+#' versions of ninetails. Previously, read classes were labeled
+#' \code{"modified"}, \code{"unmodified"}, and \code{"unclassified"}.
+#' These have been changed to \code{"decorated"}, \code{"blank"}, and
+#' \code{"unclassified"}, since the presence of non-A within a poly(A)
+#' tail does not necessarily result from post-transcriptional modification;
+#' it may be caused by semi-templated tails, polymerase slippage, or other
+#' mechanisms.
+#'
+#' @param df Data frame. Ninetails read classification results
+#'   (\code{class_data}) or the output of \code{\link{merge_nonA_tables}}.
+#'   Must contain a \code{class} column.
+#'
+#' @return Data frame with corrected class labels in the \code{class} column.
+#'
+#' @keywords internal
+#'
+#' @examples
+#' \dontrun{
+#'
+#' class_data <- minitails:::correct_labels(class_data)
+#'
+#' }
+#'
+correct_labels <- function(df) {
+  assert_condition(
+    is.data.frame(df),
+    "Provided input must be dataframe. Please provide a valid argument."
+  )
+
+  if ("class" %in% colnames(df)) {
+    df$class <- ifelse(
+      df$class == "modified",    "decorated",
+      ifelse(
+        df$class == "unmodified", "blank",
+        df$class  # "blank", "decorated", "unclassified" pass through unchanged
+      )
+    )
+  }
+
+  return(df)
+}
+
