@@ -76,7 +76,7 @@ read_class_single <- function(class_path, sample_name = NA) {
     dplyr::as_tibble()
 
   # resolve backcompatibility issues (from v.0.9)
-  class_data <- minitails::correct_labels(class_data)
+  class_data <- correct_labels(class_data)
 
   if (!is.na(sample_name)) {
     # set sample_name (if was set)
